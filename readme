@@ -1,0 +1,148 @@
+# Book My Trip – Responsive Vacation Planning Website
+
+A visually impressive, fully responsive travel booking website. This project showcases styled destination cards, testimonials, accommodation details, and a feature-rich booking form — all built with modern HTML5 and CSS3. No backend or dynamic logic is present: this is a dummy/demo project for learning, portfolio display, or static site template use.
+
+-----------------
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Setup and Usage](#setup-and-usage)
+- [Folder & File Structure](#folder--file-structure)
+- [Customizations & Sections](#customizations--sections)
+- [Validation & Testing](#validation--testing)
+- [Credits & Attributions](#credits--attributions)
+- [License](#license)
+- [Contact](#contact)
+
+------------------
+
+## Project Overview
+
+**Book My Trip** simulates a sleek vacation booking website with modern UI and robust accessibility. You’ll find smooth sticky navigation, animated cards, testimonials, a gallery of rooms, payment options, and a multi-field booking form. This template is perfect as a foundation for real booking sites, as a student assignment, or as a front-end portfolio piece.
+
+------------------
+
+## Features
+
+- **Sticky Navigation Header:** Always-accessible navbar with color highlights and drop shadow.
+- **Animated Hero Section:** Welcoming message and call-to-action with modern visual flair.
+- **Destinations Gallery:** Grid of cards for international and Indian destinations, with images and highlights.
+- **Testimonial Cards:** Showcase of customer feedback to build trust.
+- **Accommodations Display:** Gallery for room types (double, four-bed, AC/Non-AC), each with details and links.
+- **Comprehensive Booking Form:**
+  - Collects user personal info, trip preferences, room/bed selection, and payment option.
+  - Utilizes required fields and pattern validation for UX.
+  - Includes textareas for custom requirements.
+- **Mobile Responsiveness:** Adapts design for any screen using CSS media queries.
+- **Custom Fonts, Colors, and Shadows:** Uses Google Fonts, accents, and glowing/shadow effects for a high-end look.
+- **CSS Animations:** Intro and hover animations for UI depth.
+- **Print-Ready and Accessible:** High-contrast colors, alt text, semantic structure.
+- **No JavaScript:** Only HTML and CSS, so it’s easy to read, maintain, and modify.
+
+------------------
+
+## Screenshots
+
+> *Optional: Insert screenshots showing desktop/laptop and mobile views, e.g. `screenshots/hero-desktop.png`, `screenshots/form-mobile.png`, etc.*
+
+------------------
+
+## Setup and Usage
+
+### Prerequisites
+
+- Any modern desktop or mobile web browser (Chrome, Firefox, Edge, Safari).
+- No installations or server setup required.
+
+### Quick Start
+
+1. Clone or download this repository:
+
+    -> https://github.com/pratyush06-aec/book-my-trip.git
+
+2. Ensure the `assets` directory (with all images) stays alongside `index.html` and `styles.css`.
+3. Open `index.html` in your browser.
+
+> **Tip:** If you update CSS or assets, refresh your browser with Ctrl+Shift+R to avoid cache issues.
+
+------------------
+
+## Folder & File Structure
+
+BookMyTrip/
+│
+├── index.html # Main HTML file with all site sections
+├── styles.css # Central stylesheet for layout, color, fonts, and animations
+├── assets/ # Images used throughout the site
+│ ├── logo.png
+│ ├── himalayas.jpg
+│ ├── adventure.png
+│ ├── reviews.png
+│ ├── paris.png
+│ ├── lakshadweep.png
+│ ├── leh.png
+│ ├── nepal.png
+│ ├── kyoto.png
+│ ├── england.png
+│ ├── double_bed_room.avif
+│ ├── double_bed_room (non-ac).jpg
+│ ├── four_bed_room (non-ac).webp
+│ └── four_bed_room.jpg
+└── README.md # This documentation file
+
+
+------------------
+
+## Customizations & Sections
+
+- **Hero and Navigation:** Modify `header` and `.hero` sections for brand and site welcome text.
+- **Destinations:** Each card in `#destinations` can be replaced with your own destination, image, and description.
+- **Room Galleries:** Add/replace images for other accommodation types in `#rooms`.
+- **Booking Form:** All labels, placeholders, field types, and validations are customizable in `#booking`.
+- **Testimonials:** Edit or add new testimonial cards in `#testimonials`.
+- **Visual/CSS:** Colors, widths, backgrounds, transitions, and fonts are easily changed within `styles.css`.
+- **Accessibility:** All images feature descriptive `alt` attributes and content structure is semantic for screen readers.
+
+------------------
+
+## Validation & Testing
+
+As a static HTML/CSS site, no automated logic/unit tests are required.
+
+- **Manual Testing:** All interactive elements reviewed in Chrome and Firefox for modern desktop/mobile compatibility.
+- **Accessibility:** Standard color contrast (AA+), keyboard navigation, and meaningful alt text.
+- **W3C Validation:** HTML and CSS are checked with [W3C Validators](https://validator.w3.org/).
+- **Form Fields:** Basic browser-side validation via `required`, `pattern`, and `type` attributes.
+
+------------------
+
+## Credits & Attributions
+
+- **Images:** Demo images from open assets or for example only. Substitute with your own images for production or public deployments.
+- **Fonts:** [Google Fonts](https://fonts.google.com/) (“Playfair Display” & “Poppins”).
+- **Design & Color Inspiration:** Inspired by leading travel portals’ layout and UX patterns.
+
+------------------
+
+## License
+
+MIT License.  
+For educational and demo use only. If you use this template for commercial projects, change all images and branding and ensure your own content and licensing.
+
+------------------
+
+## Contact
+
+For support, feedback, or demo inquiries:
+
+- Email: [support@bookmytrip.com](mailto:support@bookmytrip.com)
+- Phone: +91-98765-43210
+
+------------------
+
+**This is a non-commercial demonstration project. No real bookings or data processing are performed.**
+
+
