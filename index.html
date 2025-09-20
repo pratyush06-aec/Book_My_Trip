@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"> <!-- Defines character encoding to UTF-8 for international character support -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive scaling on mobile devices -->
+    <title> Book My Trip - Vacation Planning </title> <!-- Page title displayed on browser tab -->
+
+    <!-- Google Fonts preconnect for faster font loading -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Font styles used on the website -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Link to external CSS stylesheet -->
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+
+        <!-- Brand logo and site title -->
+
+        <div class="header-brand">
+            <img src="assets/logo.png" alt="Book My Trip Logo" class="header-logo">
+            <!-- Logo image with alt text for accessibility -->
+            <h1>Book My Trip</h1> <!-- Main site heading -->
+        </div>
+
+        <!-- Main navigation links for page sections -->
+
+        <nav>
+            <a href="#destinations">Destinations</a>
+            <a href="#booking">Booking</a>
+            <a href="#testimonials">Reviews</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero section with welcoming message and call to action -->
+
+        <section class="hero">
+            <h2>Your Next Adventure Awaits</h2>
+            <p>Explore breathtaking destinations and create unforgettable memories. We handle the planning, you handle
+                the packing.</p>
+            <br>
+            <br>
+            <a href="#booking" class="cta-button">Start Planning Now</a> <!-- Button to jump to booking form -->
+        </section>
+
+        <!-- Featured destination cards with images and descriptions -->
+
+        <section id="destinations">
+            <h2> Featured Destinations </h2>
+            <br>
+            <br>
+            <div class="destinations-grid">
+                <div class="card">
+                    <img src="assets/paris.png" alt="Eiffel Tower in Paris">
+                    <!-- Image with meaningful alt text for SEO and accessibility -->
+                    <div class="card-content">
+                        <h3> Paris, France </h3>
+                        <p>Experience the city of lights, world-class art, and romantic cafes.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/lakshadweep.png" alt="Overwater bungalows in the Lakshadweep">
+                    <div class="card-content">
+                        <h3> Lakshadweep, India </h3>
+                        <p>Relax in pristine overwater bungalows with crystal-clear turquoise waters.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/leh.png" alt="Mountains of Leh">
+                    <div class="card-content">
+                        <h3> Leh, India </h3>
+                        <p> Enjoy mountaineering at Leh.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/nepal.png" alt="Temples in Nepal">
+                    <div class="card-content">
+                        <h3> Nepal </h3>
+                        <p>Discover ancient temples, serene gardens.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/kyoto.png" alt="Temples in Kyoto, Japan">
+                    <div class="card-content">
+                        <h3> Kyoto, Japan </h3>
+                        <p>Discover ancient temples, serene gardens, and traditional geishas.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/england.png" alt="Natural Landscapes in England">
+                    <div class="card-content">
+                        <h3> England </h3>
+                        <p>Discover historic and architectural grandeur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials section to build trust with visitor reviews -->
+
+        <section id="testimonials">
+            <h2> What Our Travelers Say </h2>
+            <br>
+            <br>
+            <div class="testimonials-grid">
+                <div class="card testimonial-card">
+                    <div class="card-content">
+                        <p>"Book My Trip planned the perfect honeymoon for us! Every detail was taken care of. Highly
+                            recommended!"</p>
+                        <footer>- Mrs&Mr.Priya & Rohan Bisth.</footer> <!-- Testimonial author attribution -->
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="card-content">
+                        <p>"An absolutely seamless experience from start to finish. The customer support was fantastic."
+                        </p>
+                        <footer>- Ankit Sharma</footer>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accommodation options with images and details -->
+
+        <section id="rooms">
+            <h2> Your Accommodation </h2>
+            <br>
+            <br>
+            <br>
+            <div class="card">
+                <a
+                    href="https://www.hilton.com/im/en/CHIMAHX/15054409/kana-2020-hampton-matteson-kxtd-02.jpg?impolicy=crop&cw=4575&ch=2561&gravity=NorthWest&xposition=0&yposition=219&rw=768&rh=430">
+                    <img src="assets/double_bed_room.avif" alt="Double Bed Room"> <!-- Image linking to a source -->
+                </a>
+                <div class="card-content">
+                    <h3> Double Bed </h3>
+                    <p> AC (centralised) </p>
+                </div>
+            </div>
+
+            <!-- Additional room cards with images and descriptions -->
+
+            <br>
+            <br>
+            <div class="card">
+                <a href="https://i.pinimg.com/736x/74/c5/c4/74c5c4820c8659fdc1b9cb33d060aaad.jpg">
+                    <img src="assets/double_bed_room (non-ac).jpg" alt="Double Bed Room">
+                </a>
+                <div class="card-content">
+                    <h3> Double Bed </h3>
+                    <p> (Non-AC) </p>
+                </div>
+            </div>
+            <br>
+            <br>
+            <div class="card">
+                <a href="https://www.bing.com/images/blob?bcid=SxvWdUQUX-4IWJfnLSikvShAGeve.....zg">
+                    <img src="assets/four_bed_room (non-ac).webp" alt="Four Beded Room">
+                </a>
+                <div class="card-content">
+                    <h3> Four Beded </h3>
+                    <p> (Non-AC) </p>
+                </div>
+            </div>
+            <br>
+            <br>
+            <div class="card">
+                <a href="https://www.bing.com/images/blob?bcid=S3btc2lHd-4IWJfnLSikvShAGeve.....yA">
+                    <img src="assets/four_bed_room.jpg" alt="Four Beded Room">
+                </a>
+                <div class="card-content">
+                    <h3> Four Beded </h3>
+                    <p> (AC) </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking section with form for users to submit their details -->
+
+        <section id="booking">
+            <h2> Plan Your Perfect Getaway </h2>
+            <br>
+            <br>
+            <form action="/submit.php" method="post">
+                <ol>
+                    <!-- Group for first name input -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="first_name">First Name</label>
+                            <input id="first_name" type="text" placeholder="Enter your first name" required>
+                        </li>
+                    </div>
+                    <br>
+
+                    <!-- Group for last name input -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="last_name">Last Name</label>
+                            <input id="last_name" type="text" placeholder="Enter your last name" required>
+                        </li>
+                    </div>
+                    <br>
+
+                    <!-- Group for phone number input -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="phone">Phone Number</label>
+                            <input id="phone" type="tel" placeholder="Enter your phone number" pattern="[0-9]{10}"
+                                required>
+                        </li>
+                    </div>
+                    <br>
+
+                    <!-- Group for email input -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="email">Email</label>
+                            <input id="email" type="email" placeholder="Enter your email" required>
+                        </li>
+                    </div>
+                    <br>
+
+                    <!-- Group for date of birth input -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="dob">Date Of Birth</label>
+                            <input id="dob" type="date" required>
+                        </li>
+                    </div>
+                    <br>
+
+                    <!-- Group for gender selection -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="gender">Gender</label>
+                            <select id="gender" required>
+                                <option value="" disabled selected>Select gender</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="transgender">Transgender</option>
+                            </select>
+                        </li>
+                    </div>
+                </ol>
+                <br>
+
+                <!-- Section for total heads excluding children -->
+
+                <ul>
+                    <h3>Total number of heads (excluding children aged &lt;10)</h3>
+                    <br>
+                    <div class="radio-group">
+
+                        <!-- Radio buttons for number of heads -->
+
+                        <li>
+                            <label><input type="radio" name="heads" value="2">2</label>
+                        </li>
+                        <li>
+                            <label><input type="radio" name="heads" value="4">4</label>
+                        </li>
+                        <li>
+                            <label><input type="radio" name="heads" value="6">6</label>
+                        </li>
+                        <li>
+                            <label><input type="radio" name="heads" value="8">8</label>
+                        </li>
+                        <li>
+                            <label><input type="radio" name="heads" value="10">10</label>
+                        </li>
+                    </div>
+                    <br>
+
+                    <!-- Input fields for number of males, females, children -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="male_count">Number of males</label>
+                            <input id="male_count" type="number" min="0" placeholder="Enter the number of males"
+                                required>
+                        </li>
+                    </div>
+                    <div class="input-group">
+                        <li>
+                            <label for="female_count">Number of females</label>
+                            <input id="female_count" type="number" min="0" placeholder="Enter the number of females"
+                                required>
+                        </li>
+                    </div>
+                    <div class="input-group">
+                        <li>
+                            <label for="children_count">Number of children (aged &lt;10)</label>
+                            <input id="children_count" type="number" min="0" placeholder="Enter the number of children"
+                                required>
+                        </li>
+                    </div>
+                </ul>
+                <br>
+
+                <!-- Trip details section with radio buttons for destination type -->
+
+                <ul>
+                    <h3>Trip Details</h3>
+                    <br>
+                    <div class="radio-group">
+                        <li>
+                            <label><input type="radio" name="destination" value="overseas">Overseas</label>
+                        </li>
+                        <li>
+                            <label><input type="radio" name="destination" value="inland">Inland</label>
+                        </li>
+                    </div>
+                    <br>
+
+                    <!-- Input for date of start -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="dos"> Date Of Start </label>
+                            <input id="dos" type="date" required>
+                        </li>
+                    </div>
+
+                    <!-- Input for date of return -->
+
+                    <div class="input-group">
+                        <li>
+                            <label for="dor"> Date Of Return </label>
+                            <input id="dor" type="date" required>
+                        </li>
+                    </div>
+                </ul>
+                <br>
+
+                <!-- Rooms heading -->
+
+                <ul>
+                    <li>
+                        <h3> Rooms </h3>
+                    </li>
+                </ul>
+                <br>
+                <ol>
+                    <!-- Checkbox input for Double Bed Room -->
+
+                    <div>
+                        <li>
+                            <input id="2" type="checkbox" name="Double Bed Room" value="2">
+                            <label for="2"> Double Bed Room (2-heads) (₹4000/-) </label>
+                        </li>
+                    </div>
+
+                    <!-- Input for number of Double Bed Rooms -->
+
+                    <div class="input-group">
+                        <label for="room_count_double">Number of rooms</label>
+                        <input id="room_count_double" type="number" min="0" placeholder="Enter the number of rooms">
+                    </div>
+                    <br>
+
+                    <!-- Checkbox input for Four Beded Room -->
+
+                    <div>
+                        <li>
+                            <input id="4" type="checkbox" name="Four Beded Room" value="4">
+                            <label for="4"> Four Beded Room (4-heads) (₹5500/-) </label>
+                        </li>
+                    </div>
+
+                    <!-- Input for number of Four Beded Rooms -->
+
+                    <div class="input-group">
+                        <label for="room_count_four">Number of rooms</label>
+                        <input id="room_count_four" type="number" min="0" placeholder="Enter the number of rooms">
+                    </div>
+                </ol>
+                <br>
+
+                <!-- Room types - checkbox options -->
+
+                <ul>
+                    <li>
+                        <h3>Types of Rooms</h3>
+                    </li>
+                </ul>
+                <br>
+                <ol>
+                    <div class="checkbox-group">
+                        <li>
+                            <label><input type="checkbox" name="room_type" value="AC(without smoking)">AC (without
+                                smoking) </label>
+                        </li>
+                        <li>
+                            <label><input type="checkbox" name="room_type" value="NON-AC(without smoking)">Non-AC
+                                (without smoking) </label>
+                        </li>
+                        <li>
+                            <label><input type="checkbox" name="room_type" value="AC(with smoking)">AC (₹500/- extra)
+                                (with smoking) </label>
+                        </li>
+                        <li>
+                            <label><input type="checkbox" name="room_type" value="NON-AC(with smoking)">Non-AC (₹500/-
+                                extra) (with smoking) </label>
+                        </li>
+                    </div>
+                </ol>
+                <br>
+
+                <!-- Payment method selection -->
+
+                <ul>
+                    <li>
+                        <h3>Choose Payment Method</h3>
+                    </li>
+                </ul>
+                <br>
+                <ol>
+                    <div class="radio-group">
+                        <li>
+                            <label><input type="radio" name="payment" value="upi"> UPI </label>
+                        </li>
+                        <li>
+                            <label><input type="radio" name="payment" value="debit_card"> Debit Card </label>
+                        </li>
+                        <li>
+                            <label><input type="radio" name="payment" value="credit_card"> Credit Card </label>
+                        </li>
+                    </div>
+                </ol>
+                <br>
+
+                <!-- Preferences textarea for additional user input -->
+
+                <h3> Preferences </h3>
+                <br>
+                <div class="input-group">
+                    <label for="extra_requirements"> Tell us about your dream vacation (e.g., beach relaxation, mountain
+                        hiking, city tours)</label>
+                    <textarea id="extra_requirements" placeholder="Enter your preferences here..." rows="4"></textarea>
+                </div>
+
+                <!-- Buttons for submitting the form -->
+
+                <button type="submit">Request A Quote</button>
+                <br>
+                <br>
+                <br>
+                <br>
+                <button type="submit">Confirm Booking</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer section with contact info, FAQ, and about -->
+
+    <footer>
+        <div class="info-container">
+            <section class="faq-section" id="faq">
+                <h3> FAQ </h3>
+                <br>
+
+                <!-- Common questions answered -->
+
+                <p><strong> 1. How do I get confirmation? </strong> Once submitted, you will receive email and SMS
+                    confirmation and the invoice of the payment would be automatically generated and sent to the
+                    registered mail-I'd. </p>
+                <p><strong> 2. Can I modify my booking? </strong> Yes, visit 'Contact' below for support.</p>
+                <p><strong> 3. What payment methods are accepted? </strong> UPI, Debit, and Credit Cards (see form
+                    above).
+                </p>
+            </section>
+            <section id="about">
+                <h3>About</h3>
+                <br>
+                <p>Book My Trip helps you plan vacations with ease, offering secure booking and flexible accommodation.
+                </p>
+            </section>
+            <section id="contact">
+                <h3>Contact</h3>
+                <br>
+
+                <!-- Contact details for user support -->
+
+                <ul>
+                    <li>
+                        Email (📭): support@bookmytrip.com
+                    </li>
+                    <li>
+                        Phone (📱): +91-98765-43210
+                    </li>
+                </ul>
+            </section>
+        </div>
+        <h6>2025 &copy; All Rights Reserved | Book My Trip</h6>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,455 @@
+/* --- Animation Definition --- */
+
+/* Defines fadeIn keyframe for element entrance animation (opacity from 0 to 1 and upward movement) */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Sets base typography, background image, global color, and smooth scrolling */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-image: url("assets/himalayas.jpg");                    /* Full-page background */
+  background-size: cover;                       /* Image covers the whole view */
+  background-position: center;                    /* Centers image */
+  background-repeat: no-repeat;
+  background-attachment: fixed;                 /* Fixed background for parallax effect */
+  background-color: #0d1b2a;                       /* Fallback bg color */
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  scroll-behavior: smooth;                       /* Smooth section scrolling */
+}
+
+/* --- MODERNIZED HEADER (STICKY NAVIGATION) --- */
+
+header {
+  position: sticky;                       /* Header stays at the top when scrolling */
+  top: 0;                        /* Offset from top: stick to the top */
+  z-index: 1000;                            /* Header stays above all content */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background-color: #0d1b2a;
+  border-bottom: 2px solid #00bfff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);                         /* Subtle shadow for depth */
+}
+
+/* Logo and branding section in the header */
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;                        /* Space between logo and title */
+}
+
+.header-logo {
+  width: 60px;
+  height: auto;
+  margin-bottom: 0;                       /* Align logo with text */
+}
+
+/* Main site title styles */
+
+header h1 {
+  color: #ffffff;
+  text-shadow: 0 0 5px #ffffff, 0 0 10px #00bfff;              /* Glowing effect */
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+/* Navigation styling */
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin-top: 0;
+}
+
+/* Navigation link styles */
+
+nav a {
+  color: #ffffff;
+  background: rgba(28, 42, 79, 0.85);                      /* Semi-transparent background */
+  border: 1px solid #00bfff;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin: 0 8px;
+  transition: all 0.3s ease;                       /* Animated hover effect */
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+nav a:hover {
+  background: #00bfff;
+  color: #0d1b2a;
+  transform: translateY(-2px);                      /* Slight upward movement on hover */
+  box-shadow: 0 4px 10px rgba(0, 191, 255, 0.5);
+}
+
+/* --- MAIN CONTENT WITH DEPTH --- */
+
+main {
+  max-width: 1100px;
+  margin: 40px auto;
+  background: rgba(28, 42, 79, 0.9);                       /* Card-like effect for content */
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);                     /* Large shadow for depth */
+  overflow: hidden;                        /* Prevent children overflowing rounded corners */
+}
+
+/* Content section styling with padding and border */
+
+section {
+  padding: 60px 40px;
+  border-bottom: 1px solid #3f51b5;
+}
+
+section:last-child {
+  border-bottom: none;                         /* Removes border for the last section */
+}
+
+/* Headings use a different font for contrast */
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+}
+
+/* Section main headings */
+
+h2 {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #ffffff;
+  margin-bottom: 50px;
+  text-shadow: 0 0 8px #00bfff, 0 0 12px #00bfff;                    /* Subtle neon glow */
+}
+
+/* Subheadings styling */
+
+h3 {
+  color: #ffffff;
+  border-bottom: 2px solid #00bfff;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+  margin-top: 30px;
+}
+
+/* Hero section: large banner area at top of main */
+
+.hero {
+  min-height: 70vh;                      /* Large visual impact */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  background-image: url("assets/adventure.png");                       /* Decorative bg image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+}
+
+/* Main hero heading */
+
+.hero h2 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+
+  /* UPDATED - Removed the neon glow for a clean white look with a simple shadow for readability. */
+  
+  /* Clean look with subtle shadow for legibility on bg */
+
+  text-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+}
+
+/* Hero description text */
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin-bottom: 30px;
+  color: #e0e0e0;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+}
+
+/* Testimonial section with image background and overlay */
+
+#testimonials {
+  background-image: linear-gradient(
+      rgba(13, 27, 42, 0.85),
+      rgba(13, 27, 42, 0.85)
+    ),
+    url("assets/reviews.png");                         /* Faded overlay with background */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Call-to-action (button-like link) */
+
+.cta-button {
+  background: #00bfff;
+  color: #0d1b2a;
+  padding: 15px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.5);
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 35px rgba(0, 191, 255, 0.8);
+}
+
+/* Responsive grid for cards/destinations/testimonials */
+
+.destinations-grid,
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+/* --- MODERNIZED CARDS WITH ANIMATION --- */
+
+.card {
+  background: #1c2a4f;                     /* Dark blue card background */
+  border: 1px solid #3f51b5;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  animation: fadeIn 0.6s ease-in-out forwards;                      /* Fade-in effect on load */
+}
+
+/* Hover effect for card elevation and color highlight */
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  border-color: #00bfff;
+}
+
+/* Ensures all card images have consistent size and cropping */
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Card content padding */
+
+.card-content {
+  padding: 25px;
+}
+
+/* Remove subheading border in cards */
+
+.card-content h3 {
+  margin-top: 0;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Styles testimonial paragraph in card */
+
+.testimonial-card p {
+  font-style: italic;
+  margin-bottom: 15px;
+  color: #d1d1d1;
+}
+
+/* Highlights testimonial author */
+
+.testimonial-card footer {
+  text-align: right;
+  font-weight: bold;
+  color: #00bfff;
+}
+
+/* Form/label and input styling */
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #b0bec5;
+}
+
+/* Input, select, and textarea design for forms */
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  background: #1c2a4f;
+  color: #ffffff;
+  border: 1px solid #3f51b5;
+  border-radius: 5px;
+  font-size: 1rem;
+  margin-bottom: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+/* Placeholder text color */
+
+::placeholder {
+  color: #78909c;
+  opacity: 1;
+}
+
+/* Allow textarea resize vertically only */
+
+textarea {
+  resize: vertical;
+}
+
+/* Highlight input focus for accessibility/feedback */
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #00bfff;
+  box-shadow: 0 0 10px rgba(0, 191, 255, 0.6);
+  outline: none;
+}
+
+/* Margin for input group containers in forms */
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+/* Modern button styling for form submissions */
+
+button[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: transparent;
+  color: #00bfff;
+  border: 2px solid #00bfff;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  text-shadow: 0 0 3px rgba(0, 191, 255, 0.6);
+  transition: all 0.3s ease;
+  margin-top: 24px;
+}
+
+/* Button hover effect for visual feedback */
+
+button[type="submit"]:hover {
+  background: #00bfff;
+  color: #0d1b2a;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Footer styles for the whole website */
+
+footer {
+  background: #0d1b2a;
+  padding: 18px 0;
+  text-align: center;
+}
+
+/* Footer info container for About, Contact, FAQ */
+
+.info-container {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Footer info sections styled as cards */
+
+.info-container > section {
+  flex: 1;
+  margin-bottom: 0;
+  background: #1c2a4f;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #3f51b5;
+}
+
+/* Subtle faded text for copyright */
+
+footer h6 {
+  color: #9e9e9e;
+  margin: 20px 0 0 0;
+  font-weight: normal;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+}
+
+/* --- RESPONSIVE ADJUSTMENTS --- */
+
+@media (max-width: 900px) {
+
+  /* --- RESPONSIVE ADJUSTMENTS --- */
+
+  /* Header stacks vertically and reduces padding on small screens */
+  
+  header {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  nav {
+    margin-top: 15px;
+    width: 100%;
+    justify-content: center;
+  }
+
+  main {
+    margin: 20px 10px;
+    padding: 1rem;
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+
+  .info-container {
+    flex-direction: column;
+  }
+
+  .hero h2 {
+    font-size: 2.8rem;
+  }
+}
